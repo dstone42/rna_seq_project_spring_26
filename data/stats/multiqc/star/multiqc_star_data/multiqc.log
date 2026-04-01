@@ -1,0 +1,287 @@
+[2026-03-16 21:18:15,031] multiqc                                            [DEBUG  ]  This is MultiQC v1.12
+[2026-03-16 21:18:15,032] multiqc                                            [DEBUG  ]  No MultiQC config found: /uufs/chpc.utah.edu/sys/installdir/MultiQC/1.12/lib/python3.9/site-packages/multiqc_config.yaml
+[2026-03-16 21:18:15,033] multiqc                                            [DEBUG  ]  No MultiQC config found: /uufs/chpc.utah.edu/common/home/u1025397/.multiqc_config.yaml
+[2026-03-16 21:18:15,034] multiqc                                            [DEBUG  ]  No MultiQC config found: multiqc_config.yaml
+[2026-03-16 21:18:15,034] multiqc                                            [DEBUG  ]  Command used: /uufs/chpc.utah.edu/sys/installdir/MultiQC/1.12/bin/multiqc data/aligned/star --outdir data/stats/multiqc/star --filename multiqc_star --title RNA-seq STAR alignment MultiQC --force
+[2026-03-16 21:18:15,756] multiqc                                            [WARNING]  MultiQC Version v1.33 now available!
+[2026-03-16 21:18:15,756] multiqc                                            [DEBUG  ]  Command     : /uufs/chpc.utah.edu/sys/installdir/MultiQC/1.12/bin/multiqc data/aligned/star --outdir data/stats/multiqc/star --filename multiqc_star --title RNA-seq STAR alignment MultiQC --force
+[2026-03-16 21:18:15,756] multiqc                                            [DEBUG  ]  Working dir : /scratch/general/nfs1/u1025397/school/spring_26/rna-seq/project
+[2026-03-16 21:18:15,756] multiqc                                            [DEBUG  ]  Template    : default
+[2026-03-16 21:18:15,756] multiqc                                            [DEBUG  ]  Running Python 3.9.7 (default, Sep 14 2021, 14:53:18)  [GCC 10.2.0]
+[2026-03-16 21:18:15,756] multiqc                                            [INFO   ]  Report title: RNA-seq STAR alignment MultiQC
+[2026-03-16 21:18:15,757] multiqc                                            [DEBUG  ]  Analysing modules: custom_content, ccs, ngsderive, purple, conpair, lima, peddy, somalier, methylQA, mosdepth, phantompeakqualtools, qualimap, preseq, quast, qorts, rna_seqc, rockhopper, rsem, rseqc, busco, bustools, goleft_indexcov, gffcompare, disambiguate, supernova, deeptools, sargasso, verifybamid, mirtrace, happy, mirtop, sambamba, homer, hops, macs2, theta2, snpeff, gatk, htseq, bcftools, featureCounts, fgbio, dragen, dedup, pbmarkdup, damageprofiler, biobambam2, jcvi, mtnucratio, picard, vep, sentieon, prokka, qc3C, nanostat, samblaster, samtools, sexdeterrmine, eigenstratdatabasetools, bamtools, jellyfish, vcftools, longranger, stacks, varscan2, snippy, bbmap, bismark, biscuit, hicexplorer, hicup, hicpro, salmon, kallisto, slamdunk, star, hisat2, tophat, bowtie2, bowtie1, snpsplit, odgi, pangolin, kat, leehom, adapterRemoval, clipandmerge, cutadapt, flexbar, kaiju, kraken, malt, trimmomatic, sickle, skewer, sortmerna, biobloomtools, fastq_screen, afterqc, fastp, fastqc, pychopper, pycoqc, minionqc, multivcfanalyzer, clusterflow, checkqc, bcl2fastq, bclconvert, interop, ivar, flash, seqyclean, optitype, whatshap
+[2026-03-16 21:18:15,757] multiqc                                            [DEBUG  ]  Using temporary directory for creating report: /scratch/local/u1025397/17309093/tmppxn05rf4
+[2026-03-16 21:18:15,994] multiqc                                            [INFO   ]  Search path : /scratch/general/nfs1/u1025397/school/spring_26/rna-seq/project/data/aligned/star
+[2026-03-16 21:18:16,126] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354732.Log.out
+[2026-03-16 21:18:16,130] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354732.Log.out
+[2026-03-16 21:18:16,130] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354732.Log.out
+[2026-03-16 21:18:16,138] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354732.Log.out
+[2026-03-16 21:18:16,155] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354732.Log.out
+[2026-03-16 21:18:16,165] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354732.Log.progress.out
+[2026-03-16 21:18:16,168] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354732.Log.progress.out
+[2026-03-16 21:18:16,169] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354732.Log.progress.out
+[2026-03-16 21:18:16,175] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354732.Log.progress.out
+[2026-03-16 21:18:16,186] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354732.Log.progress.out
+[2026-03-16 21:18:16,188] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354732.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:16,208] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,212] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,212] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by vep/vep_html because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by vep/vep_txt because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by rockhopper because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by rseqc/bam_stat because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by rseqc/junction_annotation because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by rseqc/read_distribution because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by rseqc/infer_experiment because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by snpeff because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:16,218] multiqc                                            [DEBUG  ]  File ignored by stacks/sumstats because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:21,459] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354738.SJ.out.tab
+[2026-03-16 21:18:21,793] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354733.Log.out
+[2026-03-16 21:18:21,797] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354733.Log.out
+[2026-03-16 21:18:21,797] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354733.Log.out
+[2026-03-16 21:18:21,804] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354733.Log.out
+[2026-03-16 21:18:21,820] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354733.Log.out
+[2026-03-16 21:18:21,830] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354733.Log.progress.out
+[2026-03-16 21:18:21,833] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354733.Log.progress.out
+[2026-03-16 21:18:21,834] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354733.Log.progress.out
+[2026-03-16 21:18:21,841] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354733.Log.progress.out
+[2026-03-16 21:18:21,853] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354733.Log.progress.out
+[2026-03-16 21:18:21,855] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354733.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:21,878] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354735.Log.out
+[2026-03-16 21:18:21,882] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354735.Log.out
+[2026-03-16 21:18:21,882] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354735.Log.out
+[2026-03-16 21:18:21,889] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354735.Log.out
+[2026-03-16 21:18:21,905] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354735.Log.out
+[2026-03-16 21:18:21,924] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354734.Log.out
+[2026-03-16 21:18:21,928] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354734.Log.out
+[2026-03-16 21:18:21,928] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354734.Log.out
+[2026-03-16 21:18:21,934] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354734.Log.out
+[2026-03-16 21:18:21,951] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354734.Log.out
+[2026-03-16 21:18:21,991] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:21,994] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:21,994] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,000] multiqc                                            [DEBUG  ]  File ignored by vep/vep_html because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,000] multiqc                                            [DEBUG  ]  File ignored by vep/vep_txt because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by rockhopper because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by rseqc/bam_stat because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by rseqc/junction_annotation because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by rseqc/read_distribution because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by rseqc/infer_experiment because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by snpeff because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:22,001] multiqc                                            [DEBUG  ]  File ignored by stacks/sumstats because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:27,417] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354732.SJ.out.tab
+[2026-03-16 21:18:27,756] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354735.Log.progress.out
+[2026-03-16 21:18:27,759] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354735.Log.progress.out
+[2026-03-16 21:18:27,759] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354735.Log.progress.out
+[2026-03-16 21:18:27,766] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354735.Log.progress.out
+[2026-03-16 21:18:27,777] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354735.Log.progress.out
+[2026-03-16 21:18:27,785] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354734.Log.progress.out
+[2026-03-16 21:18:27,789] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354734.Log.progress.out
+[2026-03-16 21:18:27,789] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354734.Log.progress.out
+[2026-03-16 21:18:27,795] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354734.Log.progress.out
+[2026-03-16 21:18:27,806] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354734.Log.progress.out
+[2026-03-16 21:18:27,808] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354735.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:27,808] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354734.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:27,826] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354737.Log.out
+[2026-03-16 21:18:27,829] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354737.Log.out
+[2026-03-16 21:18:27,829] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354737.Log.out
+[2026-03-16 21:18:27,835] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354737.Log.out
+[2026-03-16 21:18:27,851] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354737.Log.out
+[2026-03-16 21:18:27,868] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354736.Log.out
+[2026-03-16 21:18:27,871] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354736.Log.out
+[2026-03-16 21:18:27,871] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354736.Log.out
+[2026-03-16 21:18:27,878] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354736.Log.out
+[2026-03-16 21:18:27,893] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354736.Log.out
+[2026-03-16 21:18:27,917] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354737.Log.progress.out
+[2026-03-16 21:18:27,920] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354737.Log.progress.out
+[2026-03-16 21:18:27,920] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354737.Log.progress.out
+[2026-03-16 21:18:27,927] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354737.Log.progress.out
+[2026-03-16 21:18:27,938] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354737.Log.progress.out
+[2026-03-16 21:18:27,947] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354736.Log.progress.out
+[2026-03-16 21:18:27,950] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354736.Log.progress.out
+[2026-03-16 21:18:27,951] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354736.Log.progress.out
+[2026-03-16 21:18:27,957] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354736.Log.progress.out
+[2026-03-16 21:18:27,969] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354736.Log.progress.out
+[2026-03-16 21:18:27,970] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354737.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:27,970] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354736.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:27,979] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354739.Log.out
+[2026-03-16 21:18:27,983] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354739.Log.out
+[2026-03-16 21:18:27,983] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354739.Log.out
+[2026-03-16 21:18:27,989] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354739.Log.out
+[2026-03-16 21:18:28,007] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354739.Log.out
+[2026-03-16 21:18:28,028] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354738.Log.out
+[2026-03-16 21:18:28,031] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354738.Log.out
+[2026-03-16 21:18:28,032] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354738.Log.out
+[2026-03-16 21:18:28,038] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354738.Log.out
+[2026-03-16 21:18:28,054] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354738.Log.out
+[2026-03-16 21:18:28,084] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354739.Log.progress.out
+[2026-03-16 21:18:28,087] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354739.Log.progress.out
+[2026-03-16 21:18:28,088] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354739.Log.progress.out
+[2026-03-16 21:18:28,094] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354739.Log.progress.out
+[2026-03-16 21:18:28,106] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354739.Log.progress.out
+[2026-03-16 21:18:28,126] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354738.Log.progress.out
+[2026-03-16 21:18:28,129] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354738.Log.progress.out
+[2026-03-16 21:18:28,129] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354738.Log.progress.out
+[2026-03-16 21:18:28,135] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354738.Log.progress.out
+[2026-03-16 21:18:28,146] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354738.Log.progress.out
+[2026-03-16 21:18:28,148] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354739.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,148] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354738.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,171] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354741.Log.out
+[2026-03-16 21:18:28,174] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354741.Log.out
+[2026-03-16 21:18:28,174] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354741.Log.out
+[2026-03-16 21:18:28,181] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354741.Log.out
+[2026-03-16 21:18:28,197] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354741.Log.out
+[2026-03-16 21:18:28,215] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354740.Log.out
+[2026-03-16 21:18:28,218] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354740.Log.out
+[2026-03-16 21:18:28,218] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354740.Log.out
+[2026-03-16 21:18:28,225] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354740.Log.out
+[2026-03-16 21:18:28,240] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354740.Log.out
+[2026-03-16 21:18:28,267] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354741.Log.progress.out
+[2026-03-16 21:18:28,271] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354741.Log.progress.out
+[2026-03-16 21:18:28,271] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354741.Log.progress.out
+[2026-03-16 21:18:28,278] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354741.Log.progress.out
+[2026-03-16 21:18:28,290] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354741.Log.progress.out
+[2026-03-16 21:18:28,299] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354740.Log.progress.out
+[2026-03-16 21:18:28,302] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354740.Log.progress.out
+[2026-03-16 21:18:28,302] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354740.Log.progress.out
+[2026-03-16 21:18:28,309] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354740.Log.progress.out
+[2026-03-16 21:18:28,320] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354740.Log.progress.out
+[2026-03-16 21:18:28,321] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354741.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,322] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354740.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,350] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354744.Log.out
+[2026-03-16 21:18:28,353] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354744.Log.out
+[2026-03-16 21:18:28,354] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354744.Log.out
+[2026-03-16 21:18:28,361] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354744.Log.out
+[2026-03-16 21:18:28,377] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354744.Log.out
+[2026-03-16 21:18:28,386] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354743.Log.out
+[2026-03-16 21:18:28,389] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354743.Log.out
+[2026-03-16 21:18:28,390] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354743.Log.out
+[2026-03-16 21:18:28,396] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354743.Log.out
+[2026-03-16 21:18:28,413] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354743.Log.out
+[2026-03-16 21:18:28,429] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354744.Log.progress.out
+[2026-03-16 21:18:28,433] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354744.Log.progress.out
+[2026-03-16 21:18:28,433] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354744.Log.progress.out
+[2026-03-16 21:18:28,439] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354744.Log.progress.out
+[2026-03-16 21:18:28,451] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354744.Log.progress.out
+[2026-03-16 21:18:28,478] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354743.Log.progress.out
+[2026-03-16 21:18:28,482] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354743.Log.progress.out
+[2026-03-16 21:18:28,482] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354743.Log.progress.out
+[2026-03-16 21:18:28,489] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354743.Log.progress.out
+[2026-03-16 21:18:28,500] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354743.Log.progress.out
+[2026-03-16 21:18:28,502] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354744.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,502] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354743.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,509] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354742.Log.out
+[2026-03-16 21:18:28,512] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354742.Log.out
+[2026-03-16 21:18:28,513] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354742.Log.out
+[2026-03-16 21:18:28,519] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354742.Log.out
+[2026-03-16 21:18:28,535] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354742.Log.out
+[2026-03-16 21:18:28,544] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354742.Log.progress.out
+[2026-03-16 21:18:28,547] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354742.Log.progress.out
+[2026-03-16 21:18:28,548] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354742.Log.progress.out
+[2026-03-16 21:18:28,554] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354742.Log.progress.out
+[2026-03-16 21:18:28,566] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354742.Log.progress.out
+[2026-03-16 21:18:28,568] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354742.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,587] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354745.Log.out
+[2026-03-16 21:18:28,590] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354745.Log.out
+[2026-03-16 21:18:28,591] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354745.Log.out
+[2026-03-16 21:18:28,597] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354745.Log.out
+[2026-03-16 21:18:28,613] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354745.Log.out
+[2026-03-16 21:18:28,622] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354745.Log.progress.out
+[2026-03-16 21:18:28,625] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354745.Log.progress.out
+[2026-03-16 21:18:28,625] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354745.Log.progress.out
+[2026-03-16 21:18:28,632] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354745.Log.progress.out
+[2026-03-16 21:18:28,644] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354745.Log.progress.out
+[2026-03-16 21:18:28,646] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354745.Aligned.sortedByCoord.out.bam
+[2026-03-16 21:18:28,646] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354738.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,648] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354732.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,650] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354734.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,652] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354735.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,658] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354736.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,658] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354737.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,662] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354733.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,668] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354740.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,672] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354743.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:28,701] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,704] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,705] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by vep/vep_html because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by vep/vep_txt because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by rockhopper because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by rseqc/bam_stat because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by rseqc/junction_annotation because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,711] multiqc                                            [DEBUG  ]  File ignored by rseqc/read_distribution because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,712] multiqc                                            [DEBUG  ]  File ignored by rseqc/infer_experiment because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,712] multiqc                                            [DEBUG  ]  File ignored by snpeff because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:28,712] multiqc                                            [DEBUG  ]  File ignored by stacks/sumstats because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:33,924] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SRR10354744.SJ.out.tab
+[2026-03-16 21:18:34,235] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354739.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:34,237] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354744.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:34,239] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354742.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:34,246] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354741.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:34,247] multiqc                                            [DEBUG  ]  Ignoring file as matched an ignore pattern: SRR10354745.Aligned.sortedByCoord.out.bam.bai
+[2026-03-16 21:18:34,269] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,273] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,273] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by vep/vep_html because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by vep/vep_txt because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by rockhopper because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by rseqc/bam_stat because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by rseqc/junction_annotation because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,279] multiqc                                            [DEBUG  ]  File ignored by rseqc/read_distribution because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,280] multiqc                                            [DEBUG  ]  File ignored by rseqc/infer_experiment because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,280] multiqc                                            [DEBUG  ]  File ignored by snpeff because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:34,280] multiqc                                            [DEBUG  ]  File ignored by stacks/sumstats because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,523] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,864] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,867] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,868] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by vep/vep_html because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by vep/vep_txt because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by rockhopper because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by rseqc/bam_stat because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by rseqc/junction_annotation because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by rseqc/read_distribution because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,874] multiqc                                            [DEBUG  ]  File ignored by rseqc/infer_experiment because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,875] multiqc                                            [DEBUG  ]  File ignored by snpeff because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:39,875] multiqc                                            [DEBUG  ]  File ignored by stacks/sumstats because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,076] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,468] multiqc                                            [DEBUG  ]  File ignored by ccs/v4 because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,472] multiqc                                            [DEBUG  ]  File ignored by hicexplorer because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,472] multiqc                                            [DEBUG  ]  File ignored by lima/summary because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,478] multiqc                                            [DEBUG  ]  File ignored by vep/vep_html because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by vep/vep_txt because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by longranger/invocation because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by rockhopper because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by rseqc/bam_stat because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by rseqc/junction_annotation because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by rseqc/read_distribution because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by rseqc/infer_experiment because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by snpeff because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:45,479] multiqc                                            [DEBUG  ]  File ignored by stacks/sumstats because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:50,908] multiqc                                            [DEBUG  ]  File ignored by nanostat because it exceeded search pattern filesize limit: SJ.out.tab
+[2026-03-16 21:18:57,234] multiqc.plots.bargraph                             [DEBUG  ]  Using matplotlib version 3.4.3
+[2026-03-16 21:18:58,295] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354738
+[2026-03-16 21:18:58,454] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354732
+[2026-03-16 21:18:58,646] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354734
+[2026-03-16 21:18:58,817] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354735
+[2026-03-16 21:18:59,000] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354736
+[2026-03-16 21:18:59,152] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354737
+[2026-03-16 21:18:59,321] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354733
+[2026-03-16 21:18:59,457] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354740
+[2026-03-16 21:18:59,631] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354743
+[2026-03-16 21:18:59,806] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354739
+[2026-03-16 21:19:00,616] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354744
+[2026-03-16 21:19:00,783] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354742
+[2026-03-16 21:19:00,953] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354741
+[2026-03-16 21:19:01,108] multiqc.modules.star.star                          [DEBUG  ]  Duplicate ReadsPerGene sample name found! Overwriting: SRR10354745
+[2026-03-16 21:19:01,108] multiqc.modules.star.star                          [INFO   ]  Found 28 reports and 14 gene count files
+[2026-03-16 21:19:01,141] multiqc                                            [INFO   ]  Compressing plot data
+[2026-03-16 21:19:01,161] multiqc                                            [INFO   ]  Report      : data/stats/multiqc/star/multiqc_star.html
+[2026-03-16 21:19:01,161] multiqc                                            [INFO   ]  Data        : data/stats/multiqc/star/multiqc_star_data
+[2026-03-16 21:19:01,161] multiqc                                            [DEBUG  ]  Moving data file from '/scratch/local/u1025397/17309093/tmppxn05rf4/multiqc_data' to 'data/stats/multiqc/star/multiqc_star_data'
+[2026-03-16 21:19:02,073] multiqc                                            [INFO   ]  MultiQC complete
